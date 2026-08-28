@@ -66,3 +66,4 @@ You can know all the things about our project by reading this document.
 5. Stability logic ensures the output changes only when light variation is consistent, avoiding false readings.
 
 6. The processed values are displayed on seven-segment displays, providing clear and reliable visual feedback.
+   
